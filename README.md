@@ -1,7 +1,7 @@
 # Website-cv
 # Jwan Bjad Alhantoshi | Personal CV Website
 
-A professional, responsive personal CV web page built for the **CSC 3302 Web Applications Development** course (Individual Assignment).
+A professional, responsive personal CV web page built for the **CSC 3302 Web Applications Development** course (Individual Assignment, First Term 1448).
 
 ## Links
 
@@ -74,6 +74,14 @@ The color scheme is based on a custom palette:
 3. Open `index.html` in a browser, or use the **Live Server** extension.
 
 No build step or installation is required.
+
+## Deployment
+
+The site is hosted with **GitHub Pages**:
+
+1. Go to **Settings, then Pages**.
+2. Under **Source**, choose **Deploy from a branch**.
+3. Select the `main` branch and the `/ (root)` folder, then save.
 
 ## Author
 
